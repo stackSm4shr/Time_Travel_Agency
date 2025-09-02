@@ -13,7 +13,9 @@ body {
   background: #cec9c9;
   color: whitesmoke;
 }
-
+footer{
+  
+}
 .bod{
     display: flex;
     flex-direction: column;
